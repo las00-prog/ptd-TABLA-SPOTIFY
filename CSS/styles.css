@@ -1,0 +1,45 @@
+body {
+      background-color: #121212;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid black;
+    }
+
+    th {
+      background-color: rgba(0, 78, 33, 0.815); 
+      color: white;
+    }
+
+    tr:hover {
+      background-color:black;
+    }
+
+    .foto-album {
+      width: 40px;
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .cancion {
+      font-weight: bold;
+    }
+
+    .cantante {
+     color:white;
+    }
+
+    .album {
+      font-style: italic;
+    }
+  
